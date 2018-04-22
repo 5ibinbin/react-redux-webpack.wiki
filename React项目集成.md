@@ -1,5 +1,3 @@
-# React 项目集成
-
 ###### 说明：最近学习了一下`React`，新建了一个项目，使用`React`+`redux`+`webpack`+`router`+`antd`技术栈，使用`Create React App`来创建项目，这中间也是遇到了一些坑，特此记录一下，免得大家走弯路。
 
 ##### 项目创建
