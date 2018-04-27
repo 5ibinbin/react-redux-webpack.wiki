@@ -1,5 +1,3 @@
-## Redux实例教程
-
 ###### 如果你对`redux`的各个概念不熟悉请查看这篇[文章](https://github.com/5ibinbin/reduxLifeStyle/blob/master/README.md)
 
 #### 我们以登录为例来使用`redux`
